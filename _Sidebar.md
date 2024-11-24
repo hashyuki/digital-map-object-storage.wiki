@@ -1,2 +1,1 @@
-Home
-TEST
+- [Home](https://github.com/hashyuki/digital-map-object-storage/wiki)
